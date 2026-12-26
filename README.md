@@ -5,9 +5,9 @@ HTML, and CSS to strengthen my frontend development skills.
 
 ## Projects
 
-| Project | Description |
-| --- | --- |
-| [01 - Simple List](./01-simple-list/) | List management app with localStorage and input validation. |
+| Project | Description | Live Demo |
+| --- | --- | --- |
+| [01 - Simple List](./01-simple-list/) | List management app with localStorage and input validation. | [View Demo](https://giorgiubilavaspqr.github.io/javascript-practice/01-simple-list/) |
 
 ## Technologies
 

@@ -1,5 +1,7 @@
 # Simple List
 
+**Live Demo:** [Try Simple List](https://giorgiubilavaspqr.github.io/javascript-practice/01-simple-list/)
+
 A responsive list management application built with vanilla JavaScript, HTML, and CSS.
 
 ## Features
